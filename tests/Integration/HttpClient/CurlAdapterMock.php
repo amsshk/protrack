@@ -1,8 +1,8 @@
-<?php
+﻿<?php
 
-namespace Automile\Sdk\Tests\Integration\HttpClient;
+namespace EzTrack\Sdk\Tests\Integration\HttpClient;
 
-use Automile\Sdk\HttpClient\Client\CurlAdapter;
+use EzTrack\Sdk\HttpClient\Client\CurlAdapter;
 
 
 /**
@@ -125,3 +125,5 @@ class CurlAdapterMock extends CurlAdapter
     }
 
 }
+
+

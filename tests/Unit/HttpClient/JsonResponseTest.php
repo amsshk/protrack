@@ -1,9 +1,9 @@
-<?php
+﻿<?php
 
-namespace Automile\Sdk\Tests\Unit\HttpClient;
+namespace EzTrack\Sdk\Tests\Unit\HttpClient;
 
 
-use Automile\Sdk\HttpClient\Response\JsonResponse;
+use EzTrack\Sdk\HttpClient\Response\JsonResponse;
 use PHPUnit\Framework\TestCase;
 
 /**
@@ -31,7 +31,7 @@ class JsonResponseTest extends TestCase
     {
         $headers = [
             'Content-Type' => 'application/xml',
-            'X-Powered-By' => 'Automile SDK Test Suite',
+            'X-Powered-By' => 'EzTrack SDK Test Suite',
             'Header1' => 'Value1'
         ];
 
@@ -112,3 +112,4 @@ class JsonResponseTest extends TestCase
     }
 
 }
+

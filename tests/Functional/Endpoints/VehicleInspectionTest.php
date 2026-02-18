@@ -1,24 +1,24 @@
-<?php
+﻿<?php
 
-namespace Automile\Sdk\Tests\Functional\Endpoints;
+namespace EzTrack\Sdk\Tests\Functional\Endpoints;
 
-use Automile\Sdk\Models\Vehicle\Defect;
-use Automile\Sdk\Models\Vehicle\DefectAttachment;
-use Automile\Sdk\Models\Vehicle\DefectAttachmentRowset;
-use Automile\Sdk\Models\Vehicle\DefectComment;
-use Automile\Sdk\Models\Vehicle\DefectCommentRowset;
-use Automile\Sdk\Models\Vehicle\DefectRowset;
-use Automile\Sdk\Models\Vehicle\DefectStatus;
-use Automile\Sdk\Models\Vehicle\DefectStatusRowset;
-use Automile\Sdk\Models\Vehicle\Inspection;
-use Automile\Sdk\Models\Vehicle\InspectionExport;
-use Automile\Sdk\Models\Vehicle\InspectionRowset;
-use Automile\Sdk\Models\Vehicle\InspectionStatus;
-use Automile\Sdk\Models\Vehicle\InspectionStatusRowset;
-use Automile\Sdk\Tests\Functional\TestAbstract;
-use Automile\Sdk\Types\AttachmentType;
-use Automile\Sdk\Types\VehicleDefectStatusType;
-use Automile\Sdk\Types\VehicleDefectType;
+use EzTrack\Sdk\Models\Vehicle\Defect;
+use EzTrack\Sdk\Models\Vehicle\DefectAttachment;
+use EzTrack\Sdk\Models\Vehicle\DefectAttachmentRowset;
+use EzTrack\Sdk\Models\Vehicle\DefectComment;
+use EzTrack\Sdk\Models\Vehicle\DefectCommentRowset;
+use EzTrack\Sdk\Models\Vehicle\DefectRowset;
+use EzTrack\Sdk\Models\Vehicle\DefectStatus;
+use EzTrack\Sdk\Models\Vehicle\DefectStatusRowset;
+use EzTrack\Sdk\Models\Vehicle\Inspection;
+use EzTrack\Sdk\Models\Vehicle\InspectionExport;
+use EzTrack\Sdk\Models\Vehicle\InspectionRowset;
+use EzTrack\Sdk\Models\Vehicle\InspectionStatus;
+use EzTrack\Sdk\Models\Vehicle\InspectionStatusRowset;
+use EzTrack\Sdk\Tests\Functional\TestAbstract;
+use EzTrack\Sdk\Types\AttachmentType;
+use EzTrack\Sdk\Types\VehicleDefectStatusType;
+use EzTrack\Sdk\Types\VehicleDefectType;
 
 /**
  * VehicleInspection API Calls
@@ -120,7 +120,7 @@ class VehicleInspectionTest extends TestAbstract
         $attachment = $defect->getVehicleDefectAttachments()[0];
         $originalFile = getimagesize($data['VehicleDefects'][0]['VehicleDefectAttachments'][0]['DataFile']);
         $this->assertNotEmpty($originalFile);
-        $remoteFile = getimagesize('http://content.automile.com/images/' . $attachment->getAttachmentLocation());
+        $remoteFile = getimagesize('http://content.EzTrack.com/images/' . $attachment->getAttachmentLocation());
         $this->assertNotEmpty($remoteFile);
         $this->assertEquals($originalFile[3], $remoteFile[3]);
 
@@ -189,7 +189,7 @@ class VehicleInspectionTest extends TestAbstract
         /*$attachment = $defect->getVehicleDefectAttachments()[0];
         $originalFile = getimagesize($data['VehicleDefects'][0]['VehicleDefectAttachments'][0]['DataFile']);
         $this->assertNotEmpty($originalFile);
-        $remoteFile = getimagesize('http://content.automile.com/images/' . $attachment->getAttachmentLocation());
+        $remoteFile = getimagesize('http://content.EzTrack.com/images/' . $attachment->getAttachmentLocation());
         $this->assertNotEmpty($remoteFile);
         $this->assertEquals($originalFile[3], $remoteFile[3]);*/
 
@@ -210,3 +210,5 @@ class VehicleInspectionTest extends TestAbstract
     }
 
 }
+
+

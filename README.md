@@ -1,22 +1,22 @@
-![Automile](https://content.automile.com/automile_logo_symbol_64x64.png "Automile 291 Alma Street, Palo Alto, California 943 01, US")
+﻿![EzTrack](https://content.EzTrack.com/EzTrack_logo_symbol_64x64.png "EzTrack 291 Alma Street, Palo Alto, California 943 01, US")
 
-# Official Automile REST API for PHP
-Automile offers a simple, smart, cutting-edge telematics solution for businesses to track and manage their business vehicles. Automile is a next-gen IoT solution and the overall experience is unmatched. Business of all sizes love to use Automile to get fleet intelligence whether it is understanding driving behavior, recording vehicle defects and expenses, tracking vehicles real time or securing vehicles from un-authorized use. 
+# Official EzTrack REST API for PHP
+EzTrack offers a simple, smart, cutting-edge telematics solution for businesses to track and manage their business vehicles. EzTrack is a next-gen IoT solution and the overall experience is unmatched. Business of all sizes love to use EzTrack to get fleet intelligence whether it is understanding driving behavior, recording vehicle defects and expenses, tracking vehicles real time or securing vehicles from un-authorized use. 
 
-Automile gives developers a simple way to build services and applications through its unique application program interface (API).  Our simple REST based API support more than 400 core features empowering developers to access more data and enabling tighter integration to build apps for the connected ecosystem. 
+EzTrack gives developers a simple way to build services and applications through its unique application program interface (API).  Our simple REST based API support more than 400 core features empowering developers to access more data and enabling tighter integration to build apps for the connected ecosystem. 
 
-API information can be found at https://api.automile.com. If you need any help, we are here to help. Simply email us at support@automile.com or chat with us.
+API information can be found at https://api.EzTrack.com. If you need any help, we are here to help. Simply email us at support@EzTrack.com or chat with us.
 
-The latest OpenAPI (fka Swagger) specification may be found at: https://api.automile.com/swagger/docs/v1
+The latest OpenAPI (fka Swagger) specification may be found at: https://api.EzTrack.com/swagger/docs/v1
 
 :yum:
 
-**This library allows you to quickly and easily use the Automile API via PHP.**
+**This library allows you to quickly and easily use the EzTrack API via PHP.**
 
 **This SDK is currently in beta. If you need help:**
 
-* **Use the [Issue Tracker](https://github.com/Automile/automile-php/issues) to report bugs or missing functionality in this library.**
-* **Send an email to [support@automile.com](support@automile.com) to request help with our API or your account.**
+* **Use the [Issue Tracker](https://github.com/EzTrack/EzTrack-php/issues) to report bugs or missing functionality in this library.**
+* **Send an email to [support@EzTrack.com](support@EzTrack.com) to request help with our API or your account.**
 
 ## Prerequisites
 
@@ -28,7 +28,7 @@ The latest OpenAPI (fka Swagger) specification may be found at: https://api.auto
 To install the package via [Composer](https://getcomposer.org), run the following command:
 
 ```
-composer require automile/automile-php
+composer require EzTrack/EzTrack-php
 ```
 
 You also need to require Composer's [autoload](https://getcomposer.org/doc/00-intro.md#autoloading):
@@ -39,26 +39,26 @@ require_once('vendor/autoload.php');
 
 ## Manual Installation
 
-If you prefer manual installation, you can download the [latest release](https://github.com/Automile/automile-php/releases)
+If you prefer manual installation, you can download the [latest release](https://github.com/EzTrack/EzTrack-php/releases)
 and include the autoload.php file in your code:
 
 ```php
-require_once('/path/to/automile-php/init.php');
+require_once('/path/to/EzTrack-php/init.php');
 ```
 
 ## Sign Up
 
 If you don't yet have an account, you can create one right here:
 ```php
-$userModel = AutomileClient::signUp('username@example.com');
+$userModel = EzTrackClient::signUp('username@example.com');
 echo $userModel->toPHP();
 ```
-The code above creates an Automile account and provides you with the PHP code to configure the component:
+The code above creates an EzTrack account and provides you with the PHP code to configure the component:
 ```php
-\Automile\Sdk\Config::setUsername('username@example.com');
-\Automile\Sdk\Config::setPassword('*****');
-\Automile\Sdk\Config::setApiClient('*****.automile.com');
-\Automile\Sdk\Config::setApiSecret('*****');
+\EzTrack\Sdk\Config::setUsername('username@example.com');
+\EzTrack\Sdk\Config::setPassword('*****');
+\EzTrack\Sdk\Config::setApiClient('*****.EzTrack.com');
+\EzTrack\Sdk\Config::setApiSecret('*****');
 ```
 Remember to save the code and/or the credentials for future usage.
 
@@ -77,27 +77,27 @@ PHP should be allowed to read and write into the token storage directory for the
 
 ```php
 // import required classes
-use Automile\Sdk\AutomileClient;
-use Automile\Sdk\Config;
-use Automile\Sdk\Types;
-use Automile\Sdk\Models;
+use EzTrack\Sdk\EzTrackClient;
+use EzTrack\Sdk\Config;
+use EzTrack\Sdk\Types;
+use EzTrack\Sdk\Models;
 
 // path to the token
-define('AUTOMILE_TOKEN', '/path/to/storage/automile-token.json');
+define('EzTrack_TOKEN', '/path/to/storage/EzTrack-token.json');
 
-// Automile account credentials
+// EzTrack account credentials
 // see also Sign Up section above
 Config::setUsername('username@example.com');
 Config::setPassword('*****');
-Config::setApiClient('*****.automile.com');
+Config::setApiClient('*****.EzTrack.com');
 Config::setApiSecret('*****');
 
 // initialize the client from saved token
 // if the token is missing, a new one will be created using the credentials above
-$client = AutomileClient::fromSavedToken(AUTOMILE_TOKEN);
+$client = EzTrackClient::fromSavedToken(EzTrack_TOKEN);
 
 // provide the path to the token storage file in case the new token is created, or old one refreshed
-$client->saveToken(AUTOMILE_TOKEN);
+$client->saveToken(EzTrack_TOKEN);
 
 // confirm everything's been set up correctly
 $isValid = $client->validateToken();
@@ -106,10 +106,10 @@ var_dump($isValid);
 
 If the `$isValid` variable contains boolean `true`, everything works as a charm!
 
-If something's not right, please report the issue to the [Issue Tracker](https://github.com/Automile/automile-php/issues),
+If something's not right, please report the issue to the [Issue Tracker](https://github.com/EzTrack/EzTrack-php/issues),
 and we'll get to it as soon as possible. 
 
-**Note:** Automile is currentley accepting username and password authentication for users belonging to private clients you are creating.
+**Note:** EzTrack is currentley accepting username and password authentication for users belonging to private clients you are creating.
 
 ## Methods
 
@@ -270,7 +270,7 @@ $client->createGeofence(new Models\Geofence([
 ]));
 ```
 
-![To see the created geofence visit the web or mobile app](https://content.automile.com/sdk/CreateGeofence.png "The created geofence")
+![To see the created geofence visit the web or mobile app](https://content.EzTrack.com/sdk/CreateGeofence.png "The created geofence")
 
 #### Edit a geofence
 ```php
@@ -305,7 +305,7 @@ With notifications you can also easily add webhooks, the destination for a notif
 * Webhook (HTTP Post)
 * Text
 * E-mail
-* Inbox (in Automile UI)
+* Inbox (in EzTrack UI)
 
 #### Webhook format
 ```json
@@ -434,7 +434,7 @@ $client->deletePlace(11968);
 
 ### Device Methods
 
-Devices are smartphones or/and Automile's smart boxes. Every box is attached to a vehicle.
+Devices are smartphones or/and EzTrack's smart boxes. Every box is attached to a vehicle.
 Notifications are attached to devices while places and geofences are attached to vehicles.
 
 #### Get all devices
@@ -465,7 +465,7 @@ $client->editDevice(new Models\Device([
 ]));
 ```
 **What do I use this for ?** This method is used to move a device to another vehicle.
-Automile still apply automatic creation of vehicles and moving devices when they are 
+EzTrack still apply automatic creation of vehicles and moving devices when they are 
 moved to new vehicles. But in a cases you may want to move the device manually to another
 vehicle.
 
@@ -503,7 +503,7 @@ $client->editFleet(new Models\Company([
 {
     "CompanyId" => 3331,
     "Description" => "Test",
-    "RegisteredCompanyName" => "Automile Palo Alto Fleet"
+    "RegisteredCompanyName" => "EzTrack Palo Alto Fleet"
 });
 ```
 
@@ -674,7 +674,7 @@ to simpler web hooks (that are available as part of our notifications) and allow
 and Salesforce specific authentication. It also allows for configurable retries and also extends to cover 
 modification and creation of certain objects.
 
-Publish subscribe guranteee that messages received have been fully processed in Automile's microservice architecture
+Publish subscribe guranteee that messages received have been fully processed in EzTrack's microservice architecture
 which means you can assume all properties have been set and calculated. 
 
 All published messages contains two common properties called PublishMessageType and PublishMessageDateTimeUtc.
@@ -789,10 +789,11 @@ For modified PublishMessageType will be 2.
   "AllowAutomaticUpdates": true,
   "DefaultPrivacyPolicyType": null,
   "CheckedInContactId": null,
-  "MakeImageUrl": "https://content.automile.com/vinlogo/audi.png",
+  "MakeImageUrl": "https://content.EzTrack.com/vinlogo/audi.png",
   "AllowSpeedRecording": true,
   "Nickname": "Jens",
   "CategoryColor": 2591227,
   "Tags": "Oakland clients, test"
 }
 ```
+

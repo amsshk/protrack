@@ -1,9 +1,9 @@
-<?php
+﻿<?php
 
-namespace Automile\Sdk\Tests\Unit\OAuth;
+namespace EzTrack\Sdk\Tests\Unit\OAuth;
 
-use Automile\Sdk\OAuth\Token;
-use Automile\Sdk\Storage\StorableInterface;
+use EzTrack\Sdk\OAuth\Token;
+use EzTrack\Sdk\Storage\StorableInterface;
 use PHPUnit\Framework\TestCase;
 
 /**
@@ -80,3 +80,5 @@ class TokenTest extends TestCase
     }
 
 }
+
+

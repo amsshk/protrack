@@ -1,8 +1,8 @@
-<?php
+﻿<?php
 
-namespace Automile\Sdk\Tests\Unit\Models;
+namespace EzTrack\Sdk\Tests\Unit\Models;
 
-use Automile\Sdk\Models\ModelAbstract;
+use EzTrack\Sdk\Models\ModelAbstract;
 use PHPUnit\Framework\TestCase;
 
 /**
@@ -58,3 +58,5 @@ class ModelTest extends TestCase
     }
 
 }
+
+

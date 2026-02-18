@@ -1,26 +1,26 @@
-<?php
+﻿<?php
 
-namespace Automile\Sdk\Tests\Functional\Endpoints;
+namespace EzTrack\Sdk\Tests\Functional\Endpoints;
 
-use Automile\Sdk\Models\AmbientAirTemperature;
-use Automile\Sdk\Models\AmbientAirTemperatureRowset;
-use Automile\Sdk\Models\Trip;
-use Automile\Sdk\Models\TripGeo;
-use Automile\Sdk\Models\TripGeoRowset;
-use Automile\Sdk\Models\TripPID;
-use Automile\Sdk\Models\TripPIDRowset;
-use Automile\Sdk\Models\TripRowset;
-use Automile\Sdk\Models\TripStartEndGeo;
-use Automile\Sdk\Models\Vehicle\EngineCoolantTemperature;
-use Automile\Sdk\Models\Vehicle\EngineCoolantTemperatureRowset;
-use Automile\Sdk\Models\Vehicle\FuelLevelInput;
-use Automile\Sdk\Models\Vehicle\FuelLevelInputRowset;
-use Automile\Sdk\Models\Vehicle\RPM;
-use Automile\Sdk\Models\Vehicle\RPMRowset;
-use Automile\Sdk\Models\Vehicle\Speed;
-use Automile\Sdk\Models\Vehicle\SpeedRowset;
-use Automile\Sdk\Tests\Functional\TestAbstract;
-use Automile\Sdk\Types\TripType;
+use EzTrack\Sdk\Models\AmbientAirTemperature;
+use EzTrack\Sdk\Models\AmbientAirTemperatureRowset;
+use EzTrack\Sdk\Models\Trip;
+use EzTrack\Sdk\Models\TripGeo;
+use EzTrack\Sdk\Models\TripGeoRowset;
+use EzTrack\Sdk\Models\TripPID;
+use EzTrack\Sdk\Models\TripPIDRowset;
+use EzTrack\Sdk\Models\TripRowset;
+use EzTrack\Sdk\Models\TripStartEndGeo;
+use EzTrack\Sdk\Models\Vehicle\EngineCoolantTemperature;
+use EzTrack\Sdk\Models\Vehicle\EngineCoolantTemperatureRowset;
+use EzTrack\Sdk\Models\Vehicle\FuelLevelInput;
+use EzTrack\Sdk\Models\Vehicle\FuelLevelInputRowset;
+use EzTrack\Sdk\Models\Vehicle\RPM;
+use EzTrack\Sdk\Models\Vehicle\RPMRowset;
+use EzTrack\Sdk\Models\Vehicle\Speed;
+use EzTrack\Sdk\Models\Vehicle\SpeedRowset;
+use EzTrack\Sdk\Tests\Functional\TestAbstract;
+use EzTrack\Sdk\Types\TripType;
 
 class TripTest extends TestAbstract
 {
@@ -165,3 +165,5 @@ class TripTest extends TestAbstract
     }
 
 }
+
+

@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
@@ -19,7 +19,7 @@ if (file_exists($vendorFilename)) {
 }
 
 spl_autoload_register(function ($class) {
-    $prefix = 'Automile\\Sdk\\Tests\\';
+    $prefix = 'EzTrack\\Sdk\\Tests\\';
     $base_dir = __DIR__ . '/';
 
     $len = strlen($prefix);
@@ -37,3 +37,5 @@ spl_autoload_register(function ($class) {
 
 
 unset($root, $library, $tests, $path, $vendorFilename);
+
+

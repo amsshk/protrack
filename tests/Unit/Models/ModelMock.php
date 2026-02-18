@@ -1,8 +1,8 @@
-<?php
+﻿<?php
 
-namespace Automile\Sdk\Tests\Unit\Models;
+namespace EzTrack\Sdk\Tests\Unit\Models;
 
-use Automile\Sdk\Models\ModelAbstract;
+use EzTrack\Sdk\Models\ModelAbstract;
 
 /**
  * Mock Model
@@ -40,3 +40,5 @@ class ModelMock extends ModelAbstract
     }
 
 }
+
+

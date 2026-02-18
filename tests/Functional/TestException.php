@@ -1,13 +1,15 @@
-<?php
+﻿<?php
 
-namespace Automile\Sdk\Tests\Functional;
+namespace EzTrack\Sdk\Tests\Functional;
 
-use Automile\Sdk\Exceptions\AutomileException;
+use EzTrack\Sdk\Exceptions\EzTrackException;
 
 /**
  * Functional Testing Exception
  */
-class TestException extends AutomileException
+class TestException extends EzTrackException
 {
 
 }
+
+

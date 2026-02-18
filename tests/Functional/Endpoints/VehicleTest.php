@@ -1,15 +1,15 @@
-<?php
+﻿<?php
 
-namespace Automile\Sdk\Tests\Functional\Endpoints;
+namespace EzTrack\Sdk\Tests\Functional\Endpoints;
 
-use Automile\Sdk\Models\Vehicle\CheckIn;
-use Automile\Sdk\Models\Vehicle\Status;
-use Automile\Sdk\Models\Vehicle\StatusRowset;
-use Automile\Sdk\Models\Vehicle\Vehicle2;
-use Automile\Sdk\Models\Vehicle\Vehicle2Rowset;
-use Automile\Sdk\Tests\Functional\TestAbstract;
-use Automile\Sdk\Types\FuelType;
-use Automile\Sdk\Types\TripType;
+use EzTrack\Sdk\Models\Vehicle\CheckIn;
+use EzTrack\Sdk\Models\Vehicle\Status;
+use EzTrack\Sdk\Models\Vehicle\StatusRowset;
+use EzTrack\Sdk\Models\Vehicle\Vehicle2;
+use EzTrack\Sdk\Models\Vehicle\Vehicle2Rowset;
+use EzTrack\Sdk\Tests\Functional\TestAbstract;
+use EzTrack\Sdk\Types\FuelType;
+use EzTrack\Sdk\Types\TripType;
 
 /**
  * Vehicle API calls
@@ -129,3 +129,5 @@ class VehicleTest extends TestAbstract
     }
 
 }
+
+

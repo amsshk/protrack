@@ -1,12 +1,12 @@
-<?php
+﻿<?php
 
-namespace Automile\Sdk\Tests\Integration\HttpClient;
+namespace EzTrack\Sdk\Tests\Integration\HttpClient;
 
 
-use Automile\Sdk\Config;
-use Automile\Sdk\HttpClient\Client\Curl;
-use Automile\Sdk\HttpClient\Request\HttpRequest;
-use Automile\Sdk\HttpClient\Response\JsonResponse;
+use EzTrack\Sdk\Config;
+use EzTrack\Sdk\HttpClient\Client\Curl;
+use EzTrack\Sdk\HttpClient\Request\HttpRequest;
+use EzTrack\Sdk\HttpClient\Response\JsonResponse;
 use PHPUnit\Framework\TestCase;
 
 /**
@@ -111,7 +111,7 @@ class CurlTest extends TestCase
         $responseHeaders = [
             'Content-Type' => 'application/json',
             'Content-Encoding' => 'gzip',
-            'Location' => 'https://api.automile.com/location/testing'
+            'Location' => 'https://api.EzTrack.com/location/testing'
         ];
 
         $responseHeadersStr = [];
@@ -155,3 +155,5 @@ class CurlTest extends TestCase
     }
 
 }
+
+

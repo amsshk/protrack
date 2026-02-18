@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace Automile\Sdk\Endpoints;
 
@@ -7,7 +7,7 @@ use Automile\Sdk\Config;
 use Automile\Sdk\Models\User;
 
 /**
- * SignUp Trait to be used in AutomileClient
+ * SignUp Trait to be used in EzTrackClient
  */
 trait SignUp
 {

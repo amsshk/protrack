@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace Automile\Sdk;
 
@@ -38,7 +38,7 @@ use Automile\Sdk\Endpoints\Report;
  * Automile PHP SDK Facade object
  * provides a convenient interface to the package
  */
-class AutomileClient
+class EzTrackClient
 {
 
     use SignUp, Vehicle, Trip, Contact, Geofence, Notification, NotificationMessage,
@@ -124,7 +124,7 @@ class AutomileClient
 
     /**
      * @param string|StorageInterface $storage path to the storage file or a storage object itself
-     * @return AutomileClient
+     * @return EzTrackClient
      */
     public static function fromSavedToken($storage)
     {
@@ -343,3 +343,5 @@ class AutomileClient
     }
 
 }
+
+

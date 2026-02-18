@@ -1,9 +1,9 @@
-<?php
+﻿<?php
 
-namespace Automile\Sdk\Tests\Unit\HttpClient;
+namespace EzTrack\Sdk\Tests\Unit\HttpClient;
 
-use Automile\Sdk\HttpClient\Request\HttpRequest;
-use Automile\Sdk\HttpClient\Request\RequestInterface;
+use EzTrack\Sdk\HttpClient\Request\HttpRequest;
+use EzTrack\Sdk\HttpClient\Request\RequestInterface;
 use PHPUnit\Framework\TestCase;
 
 /**
@@ -32,7 +32,7 @@ class HttpRequestTest extends TestCase
     {
         $headers = [
             'header2' => 'value2',
-            'User-Agent' => 'Automile SDK Test Suite',
+            'User-Agent' => 'EzTrack SDK Test Suite',
             'Content-Type' => 'application/xml'
         ];
         $this->assertInstanceOf(HttpRequest::class, $request->setUserAgent($headers['User-Agent']));
@@ -85,7 +85,7 @@ class HttpRequestTest extends TestCase
      */
     public function testUri(HttpRequest $request)
     {
-        $uri = 'automile/test/suit';
+        $uri = 'EzTrack/test/suit';
         $params = [
             'param1' => 'value1',
             'param2' => 'value2'
@@ -132,3 +132,5 @@ class HttpRequestTest extends TestCase
     }
 
 }
+
+

@@ -1,9 +1,9 @@
 {
-    "name": "automile/automile-php",
-    "description": "Automile API SDK",
+    "name": "amsshk/eztrack-php",
+    "description": "EzTrack PHP SDK  lightweight telematics client",
     "type": "library",
     "keywords": ["php", "sdk", "api"],
-    "homepage": "https://github.com/Automile/automile-php",
+    "homepage": "https://github.com/amsshk/eztrack",
     "license": "MIT",
     "authors": [
         {

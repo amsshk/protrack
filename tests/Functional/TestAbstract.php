@@ -1,15 +1,15 @@
-<?php
+﻿<?php
 
-namespace Automile\Sdk\Tests\Functional;
+namespace EzTrack\Sdk\Tests\Functional;
 
 
-use Automile\Sdk\AutomileClient;
+use EzTrack\Sdk\EzTrackClient;
 use PHPUnit\Framework\TestCase;
-use Automile\Sdk\Config;
+use EzTrack\Sdk\Config;
 
 /**
  * Base methods and interface for functional tests
- * @package Automile\Sdk\Tests\Functional
+ * @package EzTrack\Sdk\Tests\Functional
  */
 abstract class TestAbstract extends TestCase
 {
@@ -22,7 +22,7 @@ abstract class TestAbstract extends TestCase
     private static $_settings;
 
     /**
-     * @var AutomileClient
+     * @var EzTrackClient
      */
     private static $_client;
 
@@ -59,7 +59,7 @@ abstract class TestAbstract extends TestCase
             Config::setApiClient(self::_getSettings('client.api_client'));
             Config::setApiSecret(self::_getSettings('client.api_secret'));
 
-            $client = AutomileClient::fromSavedToken(__DIR__ . '/' . self::STORAGE_PATH);
+            $client = EzTrackClient::fromSavedToken(__DIR__ . '/' . self::STORAGE_PATH);
             $client->saveToken(__DIR__ . '/' . self::STORAGE_PATH);
 
             self::$_client = $client;
@@ -88,3 +88,5 @@ abstract class TestAbstract extends TestCase
     }
 
 }
+
+

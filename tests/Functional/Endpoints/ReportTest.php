@@ -1,25 +1,25 @@
-<?php
+﻿<?php
 
-namespace Automile\Sdk\Tests\Functional\Endpoints;
+namespace EzTrack\Sdk\Tests\Functional\Endpoints;
 
-use Automile\Sdk\Models\GeofenceReport;
-use Automile\Sdk\Models\GeofenceReportRecord;
-use Automile\Sdk\Models\GeofenceReportRecordRowset;
-use Automile\Sdk\Models\Report\CO2;
-use Automile\Sdk\Models\Report\CO2Rowset;
-use Automile\Sdk\Models\Report\Distance;
-use Automile\Sdk\Models\Report\DistanceRowset;
-use Automile\Sdk\Models\Report\Fuel;
-use Automile\Sdk\Models\Report\FuelRowset;
-use Automile\Sdk\Models\Report\IdleTime;
-use Automile\Sdk\Models\Report\IdleTimeRowset;
-use Automile\Sdk\Models\Report\TravelTime;
-use Automile\Sdk\Models\Report\TravelTimeRowset;
-use Automile\Sdk\Models\Report\TripEmail;
-use Automile\Sdk\Models\Report\TripSummary;
-use Automile\Sdk\Models\Report\TripSummaryRowset;
-use Automile\Sdk\Models\Report\VehicleSummary;
-use Automile\Sdk\Tests\Functional\TestAbstract;
+use EzTrack\Sdk\Models\GeofenceReport;
+use EzTrack\Sdk\Models\GeofenceReportRecord;
+use EzTrack\Sdk\Models\GeofenceReportRecordRowset;
+use EzTrack\Sdk\Models\Report\CO2;
+use EzTrack\Sdk\Models\Report\CO2Rowset;
+use EzTrack\Sdk\Models\Report\Distance;
+use EzTrack\Sdk\Models\Report\DistanceRowset;
+use EzTrack\Sdk\Models\Report\Fuel;
+use EzTrack\Sdk\Models\Report\FuelRowset;
+use EzTrack\Sdk\Models\Report\IdleTime;
+use EzTrack\Sdk\Models\Report\IdleTimeRowset;
+use EzTrack\Sdk\Models\Report\TravelTime;
+use EzTrack\Sdk\Models\Report\TravelTimeRowset;
+use EzTrack\Sdk\Models\Report\TripEmail;
+use EzTrack\Sdk\Models\Report\TripSummary;
+use EzTrack\Sdk\Models\Report\TripSummaryRowset;
+use EzTrack\Sdk\Models\Report\VehicleSummary;
+use EzTrack\Sdk\Tests\Functional\TestAbstract;
 
 /**
  * Report API Calls
@@ -146,3 +146,5 @@ class ReportTest extends TestAbstract
     }
 
 }
+
+

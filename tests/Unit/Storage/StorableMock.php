@@ -1,8 +1,8 @@
-<?php
+﻿<?php
 
-namespace Automile\Sdk\Tests\Unit\Storage;
+namespace EzTrack\Sdk\Tests\Unit\Storage;
 
-use Automile\Sdk\Storage\StorableInterface;
+use EzTrack\Sdk\Storage\StorableInterface;
 
 class StorableMock implements StorableInterface
 {
@@ -34,3 +34,5 @@ class StorableMock implements StorableInterface
     }
 
 }
+
+
