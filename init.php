@@ -1,20 +1,20 @@
-<?php
+﻿<?php
 /**
- * PSR-4 compatible autoloader for manual installation
- * DO NOT INCLUDE THE FILE IF YOU'RE USING COMPOSER
+ * PSR-4 compatible autoloader for manual installation.
+ * Do not include this file if using Composer autoload.
  */
 
 spl_autoload_register(function ($class) {
-    $prefix = 'Automile\\Sdk\\';
-    $base_dir = __DIR__ . '/lib/';
+    $prefix = 'EzTrack\\Sdk\\';
+    $baseDir = __DIR__ . '/lib/EzTrack/Sdk/';
 
     $len = strlen($prefix);
     if (strncmp($prefix, $class, $len) !== 0) {
         return;
     }
 
-    $relative_class = substr($class, $len);
-    $file = $base_dir . str_replace('\\', '/', $relative_class) . '.php';
+    $relativeClass = substr($class, $len);
+    $file = $baseDir . str_replace('\\', '/', $relativeClass) . '.php';
 
     if (file_exists($file)) {
         require $file;

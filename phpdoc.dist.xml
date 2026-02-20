@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <phpdoc>
-    <title>Automile PHP SDK - API Documentation</title>
+    <title>EzTrack PHP SDK - API Documentation</title>
     <parser>
         <target>docs/parser</target>
         <encoding>utf8</encoding>

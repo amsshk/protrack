@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 
 namespace EzTrack\Sdk\Tests\Integration\HttpClient;
 
@@ -111,7 +111,7 @@ class CurlTest extends TestCase
         $responseHeaders = [
             'Content-Type' => 'application/json',
             'Content-Encoding' => 'gzip',
-            'Location' => 'https://api.EzTrack.com/location/testing'
+            'Location' => 'https://api.eztrack.ezdevsoft.net/location/testing'
         ];
 
         $responseHeadersStr = [];
@@ -155,5 +155,7 @@ class CurlTest extends TestCase
     }
 
 }
+
+
 
 

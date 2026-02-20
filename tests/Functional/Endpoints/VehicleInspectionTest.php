@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 
 namespace EzTrack\Sdk\Tests\Functional\Endpoints;
 
@@ -120,7 +120,7 @@ class VehicleInspectionTest extends TestAbstract
         $attachment = $defect->getVehicleDefectAttachments()[0];
         $originalFile = getimagesize($data['VehicleDefects'][0]['VehicleDefectAttachments'][0]['DataFile']);
         $this->assertNotEmpty($originalFile);
-        $remoteFile = getimagesize('http://content.EzTrack.com/images/' . $attachment->getAttachmentLocation());
+        $remoteFile = getimagesize('https://content.eztrack.ezdevsoft.net/images/' . $attachment->getAttachmentLocation());
         $this->assertNotEmpty($remoteFile);
         $this->assertEquals($originalFile[3], $remoteFile[3]);
 
@@ -189,7 +189,7 @@ class VehicleInspectionTest extends TestAbstract
         /*$attachment = $defect->getVehicleDefectAttachments()[0];
         $originalFile = getimagesize($data['VehicleDefects'][0]['VehicleDefectAttachments'][0]['DataFile']);
         $this->assertNotEmpty($originalFile);
-        $remoteFile = getimagesize('http://content.EzTrack.com/images/' . $attachment->getAttachmentLocation());
+        $remoteFile = getimagesize('https://content.eztrack.ezdevsoft.net/images/' . $attachment->getAttachmentLocation());
         $this->assertNotEmpty($remoteFile);
         $this->assertEquals($originalFile[3], $remoteFile[3]);*/
 
@@ -210,5 +210,7 @@ class VehicleInspectionTest extends TestAbstract
     }
 
 }
+
+
 
 
