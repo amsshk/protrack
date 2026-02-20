@@ -26,6 +26,9 @@ composer install
 ```env
 EZTRACK_BASE_URL=https://api.eztrack.ezdevsoft.net
 EZTRACK_API_KEY=your_api_key
+EZTRACK_DASHBOARD_MODE=local
+# Optional for production UI switch:
+# EZTRACK_DASHBOARD_API_URL=https://eztrack.ezdevsoft.net
 ```
 
 3. Run local API server:
@@ -66,6 +69,10 @@ echo "Vehicles: " . count($vehicles) . PHP_EOL;
 
 ## Notes
 
-- The dashboard is configured for local development and polls every 15 seconds.
+- The dashboard reads `app-config.php` and supports safe switching modes:
+  - `local`: primary local API, production fallback
+  - `hybrid`: primary production API, local fallback
+  - `production`: primary production API, local fallback
+- Default mode is `local` to avoid breaking active fleet operations.
 - `local-fleet-api.php` currently returns one sample FMC130 device record.
 - Expand the API response structure as you integrate live GPS ingestion.

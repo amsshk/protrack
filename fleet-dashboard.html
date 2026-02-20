@@ -139,7 +139,13 @@
     </main>
 
     <script>
-        const API_URL = './local-fleet-api.php';
+        const DEFAULT_CONFIG = {
+            mode: 'local',
+            primaryApi: './local-fleet-api.php',
+            fallbackApi: 'https://eztrack.ezdevsoft.net',
+            refreshSeconds: 15
+        };
+        let DASHBOARD_CONFIG = DEFAULT_CONFIG;
 
         function vehicleCard(vehicle) {
             const status = (vehicle.status || 'offline').toLowerCase();
@@ -174,23 +180,55 @@
             statusNode.innerHTML = `<h2>Fleet Status (${vehicles.length})</h2>${vehicles.map(vehicleCard).join('')}`;
         }
 
+        async function fetchFleet(apiUrl) {
+            const res = await fetch(apiUrl, { cache: 'no-store' });
+            if (!res.ok) {
+                throw new Error(`HTTP ${res.status}`);
+            }
+            return res.json();
+        }
+
         async function loadFleetData() {
             const statusNode = document.getElementById('fleet-status');
+            const metaNode = document.getElementById('meta');
+            const primary = DASHBOARD_CONFIG.primaryApi || DEFAULT_CONFIG.primaryApi;
+            const fallback = DASHBOARD_CONFIG.fallbackApi || DEFAULT_CONFIG.fallbackApi;
+
             try {
-                const res = await fetch(API_URL, { cache: 'no-store' });
-                if (!res.ok) {
-                    throw new Error(`HTTP ${res.status}`);
-                }
-                const data = await res.json();
+                const data = await fetchFleet(primary);
+                metaNode.textContent = `Source: ${primary} | API status: ${data.status || 'unknown'} | Updated: ${data.timestamp || 'N/A'}`;
                 render(data);
             } catch (err) {
-                statusNode.innerHTML = `<div class="error">Failed to load fleet data from ${API_URL}: ${err.message}</div>`;
+                try {
+                    const data = await fetchFleet(fallback);
+                    metaNode.textContent = `Primary failed (${primary}). Using fallback: ${fallback} | Updated: ${data.timestamp || 'N/A'}`;
+                    render(data);
+                } catch (fallbackErr) {
+                    statusNode.innerHTML = `<div class="error">Failed primary (${primary}) and fallback (${fallback}): ${fallbackErr.message}</div>`;
+                }
             }
         }
 
-        window.addEventListener('load', () => {
+        async function loadDashboardConfig() {
+            try {
+                const res = await fetch('./app-config.php', { cache: 'no-store' });
+                if (!res.ok) {
+                    return;
+                }
+                const cfg = await res.json();
+                if (cfg && typeof cfg === 'object') {
+                    DASHBOARD_CONFIG = { ...DEFAULT_CONFIG, ...cfg };
+                }
+            } catch (err) {
+                // Keep defaults if config endpoint is unavailable.
+            }
+        }
+
+        window.addEventListener('load', async () => {
+            await loadDashboardConfig();
             loadFleetData();
-            setInterval(loadFleetData, 15000);
+            const refreshMs = Math.max(5, Number(DASHBOARD_CONFIG.refreshSeconds) || 15) * 1000;
+            setInterval(loadFleetData, refreshMs);
         });
     </script>
 </body>
