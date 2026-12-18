@@ -1,6 +1,6 @@
-# EzTrack SDK and Local Fleet Dashboard
+# proTrack SDK and Local Fleet Dashboard
 
-EzTrack is your independent fleet tracking stack running under `ezdevsoft.net`.
+proTrack is the fleet tracking dashboard and PHP SDK from [ProCap](https://procap.dev/), Abu Dhabi, UAE.
 
 This repository contains:
 - PHP SDK classes under `lib/EzTrack/Sdk`
@@ -10,7 +10,7 @@ This repository contains:
 
 ## Ownership and Branding
 
-This fork is maintained as **EzTrack** by **EzDevSoft**.
+This fork is maintained as **proTrack** by [ProCap](https://procap.dev/), Abu Dhabi, UAE. Existing SDK namespaces and environment variable names are unchanged.
 
 Primary endpoint:
 - `https://api.eztrack.ezdevsoft.net`
